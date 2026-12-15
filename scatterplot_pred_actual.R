@@ -28,7 +28,7 @@ print_usage = function() {
   cat("actual drug sensitivity values (e.g., ln(IC50)) for the GCNPath AI model.       \n")
   cat("Designed specifically for publication-ready figures (e.g., Bio-protocol).\n\n")
   cat("Usage:\n")
-  cat("  Rscript plot_pred.R --pred_file=<files> --col_pred=<col> --col_true=<col> [options]\n\n")
+  cat("  Rscript scatterplot_pred_actual.R --pred_file=<files> --col_pred=<col> --col_true=<col> [options]\n\n")
   cat("Required Arguments:\n")
   cat("  --pred_file      Path to prediction file(s). Supports wildcards (e.g. *.csv)   \n")
   cat("                   and multiple files separated by '|'.                          \n")
