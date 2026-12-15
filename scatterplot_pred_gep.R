@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 
 # ==============================================================================
-# _scatterplot_pred_gep.R
+# scatterplot_pred_gep.R
 # ==============================================================================
 # GCNPath Utility: Scatter Plot of Gene/Pathway Expression vs. Predictions
 #
@@ -34,7 +34,7 @@ print_usage = function() {
   cat("                GCNPath Gene/Pathway GEX vs. Prediction Scatter Plot            \n")
   cat("================================================================================\n")
   cat("Usage:\n")
-  cat("  Rscript _scatterplot_pred_gep.R --pred_file=<files> --gex_file=<file> --gex_name=<name> [options]\n\n")
+  cat("  Rscript scatterplot_pred_gep.R --pred_file=<files> --gex_file=<file> --gex_name=<name> [options]\n\n")
   cat("Required Arguments:\n")
   cat("  --pred_file      Path to prediction file(s). Supports wildcards (e.g. *.csv)\n")
   cat("                   and multiple files separated by '|'.\n")
