@@ -1,0 +1,15 @@
+# pip requirements for the GCNPath Docker image (python:3.8-slim, no conda).
+# Versions are exactly those installed in the GCNPath conda env, which still matches its tool.yaml.
+# torch / torch-scatter / torch-sparse / dgl are installed in the Dockerfile instead, because they
+# come from their own wheel indexes (pytorch, data.pyg.org, data.dgl.ai) rather than from PyPI.
+numpy==1.24.4
+pandas==2.0.3
+scipy==1.10.1
+scikit-learn==1.2.2
+matplotlib==3.7.3
+networkx==3.1
+tqdm==4.66.1
+# PyPI name for rdkit 2022.09.x is rdkit-pypi (the 'rdkit' PyPI package only starts at 2023.03)
+rdkit-pypi==2022.9.5
+torch-geometric==2.1.0
+dgllife==0.2.9
