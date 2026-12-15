@@ -1,4 +1,4 @@
-# GCNPath Gene/Pathway Expression vs. Prediction Scatter Plot Manual (`_scatterplot_pred_gep.R`)
+# GCNPath Gene/Pathway Expression vs. Prediction Scatter Plot Manual (`scatterplot_pred_gep.R`)
 
 Relate predicted response values (e.g. ln(IC50)) to molecular features such as gene expression level (TPM) or pathway activation scores (GSVA). This utility maps identifiers using gene, cell, and drug annotation matrices, filters combinations by cell line or drug subsets, aggregates predictions, and generates publication-ready scatter plots.
 
@@ -10,7 +10,7 @@ Relate predicted response values (e.g. ln(IC50)) to molecular features such as g
 Evaluate how SCLC cell lines respond to cisplatin compared to their level of `AKT1` gene expression:
 
 ```bash
-Rscript _scatterplot_pred_gep.R \
+Rscript scatterplot_pred_gep.R \
   --pred_file="results/IC50_GDSC/Normal/RGCN/pred_sclc_seed[0-9]+.csv" \
   --gex_file="data/cell_data/SANGER_RNA_TPM_Filt.csv" \
   --gex_name="AKT1" \
@@ -32,7 +32,7 @@ Rscript _scatterplot_pred_gep.R \
 Evaluate predicted cisplatin sensitivity against BIOCARTA AKT pathway activation scores:
 
 ```bash
-Rscript _scatterplot_pred_gep.R \
+Rscript scatterplot_pred_gep.R \
   --pred_file="results/IC50_GDSC/Normal/RGCN/pred_sclc_seed[0-9]+.csv" \
   --gex_file="processed/cell_data_biocarta/SANGER_RNA_GSVA.csv" \
   --gex_name="BIOCARTA_AKT_PATHWAY" \
@@ -51,7 +51,7 @@ Rscript _scatterplot_pred_gep.R \
 ## 📥 Input & 📤 Output Description
 
 ```text
-Rscript _scatterplot_pred_gep.R \
+Rscript scatterplot_pred_gep.R \
   --pred_file      [Path to Prediction CSV file(s); Supports wildcards and '|' separators; Mandatory] \
   --gex_file       [Path to Gene/Pathway Expression CSV file; Mandatory] \
   --gex_name       [Target Gene Symbol or Pathway Name to plot on X-Axis; Mandatory] \
