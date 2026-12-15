@@ -1,4 +1,4 @@
-# GCNPath Prediction vs. Actual Scatter Plot Manual (`_scatterplot_pred_actual.R`)
+# GCNPath Prediction vs. Actual Scatter Plot Manual (`scatterplot_pred_actual.R`)
 
 Generate high-quality, publication-ready scatter plots comparing predicted and actual drug sensitivity values (e.g., ln(IC50)) for the GCNPath AI model, with automated performance metrics and multi-seed aggregation.
 
@@ -10,7 +10,7 @@ Generate high-quality, publication-ready scatter plots comparing predicted and a
 Evaluate GCNPath predictions on the GDSC1+2 cell-blind scenario model prediction output:
 
 ```bash
-Rscript _scatterplot_pred_actual.R \
+Rscript scatterplot_pred_actual.R \
   --pred_file="results/IC50_GDSC/Cell_Blind/RGCN/pred_test_0.csv" \
   --col_pred="Prediction" \
   --col_true="LN_IC50" \
@@ -21,7 +21,7 @@ Rscript _scatterplot_pred_actual.R \
 Plot predictions on the CCLE dataset using wildcard/regular expression pattern to average prediction results across all seed models (seeds 2021 to 2030):
 
 ```bash
-Rscript _scatterplot_pred_actual.R \
+Rscript scatterplot_pred_actual.R \
   --pred_file="results/IC50_GDSC/Normal/RGCN/pred_ccle_seed[0-9]+.csv" \
   --col_pred="Prediction" \
   --col_true="LN_IC50" \
@@ -38,7 +38,7 @@ Rscript _scatterplot_pred_actual.R \
 ## 📥 Input & 📤 Output Description
 
 ```text
-Rscript _scatterplot_pred_actual.R \
+Rscript scatterplot_pred_actual.R \
   --pred_file      [Path to Prediction CSV file(s); Supports wildcards and '|' separators; Mandatory] \
   --col_pred       [Prediction Column Name in --pred_file; Mandatory] \
   --col_true       [True/Actual Values Column Name in --pred_file; Mandatory] \
