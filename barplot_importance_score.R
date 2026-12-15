@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 
 # ==============================================================================
-# barplot_importance.R
+# barplot_importance_score.R
 # ==============================================================================
 # GCNPath Grad-CAM Pathway Importance Visualization Utility
 #
@@ -27,7 +27,7 @@ print_usage = function() {
   cat("================================================================================\n")
   cat("Generates horizontal barplots or heatmaps from Grad-CAM pathway importance CSVs.\n\n")
   cat("Usage:\n")
-  cat("  Rscript barplot_importance_score.R.R --gcam_file=<files> [options]\n\n")
+  cat("  Rscript barplot_importance_score.R --gcam_file=<files> [options]\n\n")
   cat("Required Arguments:\n")
   cat("  --gcam_file      Path to Grad-CAM file(s). Supports wildcards (e.g. *gcam.csv),\n")
   cat("                   and multiple files separated by '|'.\n")
